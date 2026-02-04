@@ -81,8 +81,9 @@ export default function BabyShowerInvite() {
               <b>Date:</b> 02-21-26
             </p>
             <p>
-              <b>Time:</b> 12-6
+              <b>Time:</b> 12-6 (<span className="text-pink-700">1-4</span>)
             </p>
+            <span><b className="text-pink-700">NOTE:</b> Though the event is scheduled for 6hr timeframe. We will be in the final stretch of the preganancy and we may end early if there is too much discomfort. The highlighted time is the only guranteed mommy time.</span>
             <p>
               <b>Location:</b> 2408 Seven Mile E, Detroit, MI 48234
             </p>
@@ -97,7 +98,7 @@ export default function BabyShowerInvite() {
 
             <iframe
               src="https://docs.google.com/forms/d/e/1FAIpQLSd5bcpMRqPXAEtTg8mhAzFndD_ijzDaW7MlGIRrkRqsTNTNcA/viewform?embedded=true"
-              className="w-full h-425 rounded-xl border"
+              className="w-full h-500 md:h-425 rounded-xl border"
               title="Baby Shower RSVP"
             />
 
